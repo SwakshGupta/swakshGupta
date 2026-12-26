@@ -14,7 +14,7 @@
   />
 </p>
 
-- 🌱 I’m currently learning **NextJs,TypeScript**
+- 🌱 **
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
